@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.UrlIndir" parent="android:Theme.Material.NoActionBar" />
+</resources>
